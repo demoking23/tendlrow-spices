@@ -1,0 +1,10 @@
+{
+  "name": "tendlrow-spices-host",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static host for the TENDLROW SPICES website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
